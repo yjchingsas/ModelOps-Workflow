@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-02T03:49:51.413949Z",
+  "_captured_run_id": "r_43c98ed500824c5185d0ca70d8e0b675",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.LOANS has 12 observations and 2 variables.",
+    "NOTE: The data set WORK.SCORED has 12 observations and 8 variables.",
+    "NOTE: PROC PRINT completed: 12 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

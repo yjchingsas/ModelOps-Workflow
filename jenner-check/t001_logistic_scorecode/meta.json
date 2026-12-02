@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_logistic_scorecode",
+  "source_file": "Logistic_Regression__Pipeline_1_/dmcas_scorecode.sas",
+  "source_blob_sha": "f056b57b163704cb8a2ea5bc08f5f5935b21c037",
+  "source_commit": "0126455f208725ed74b15c11345e299f74ed8d9c",
+  "notes": "Generated logistic-regression scoring code (DATA step body) run unmodified inside a DATA step over 12 mock Delinquencies rows, then printed."
+}
